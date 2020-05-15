@@ -1,7 +1,7 @@
 # I. Các lỗi thướng gặp 
 
 ## 1. Chạy migration bị lỗi 
-**Mô tả **
+**Mô tả**
 > `SQLSTATE[HY000] [1045] Access denied for user 'phuvoblog'@'localhost' (using password: YES) (SQL: select * from information_schema.tables where table_schema = phuvoblog and table_name = migrations and table_type = 'BASE TABLE')`
 
 >   `at vendor/laravel/framework/src/Illuminate/Database/Connection.php:671`
@@ -18,6 +18,6 @@
 >       `+46 vendor frames `
 >   `47  artisan:37`
 
-Nguyên nhân :
+**Nguyên nhân :**
 * Khả năng password có chứ dấu `#`, dấu này sẽ bị bỏ qua trong `.env`, cho nên passowrd sẽ bị sai
 * Password nhập bị sai
