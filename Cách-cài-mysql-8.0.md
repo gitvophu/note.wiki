@@ -22,3 +22,9 @@
 ### 3. Cách reset password root 
  
 `mysql_secure_installation`  
+
+### 4. Cách tạo user và gán quyền  
+
+`CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';`  
+
+`GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';`  
