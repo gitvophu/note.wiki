@@ -20,10 +20,14 @@
 `sudo apt-get install mysql-server  `
 
 ### 3. Cách reset password root 
- 
+
+ Chạy lệnh sau và nhập lại mật khẩu mới.
+
 `mysql_secure_installation`  
 
 ### 4. Cách tạo user và gán quyền  
+
+Chạy lệnh :
 
 `CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';`  
 
