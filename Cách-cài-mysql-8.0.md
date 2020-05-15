@@ -1,4 +1,4 @@
-1. Gỡ cài đặt mysql hiện tại (nếu chưa cài thì bỏ qua bước này)
+###1. Gỡ cài đặt mysql hiện tại (nếu chưa cài thì bỏ qua bước này)
 - Nếu hiện tại đã cài đặt mysql thì hãy gỡ nó trước
 
 `sudo apt-get remove --purge mysql*  `  
@@ -9,7 +9,7 @@
 `sudo apt-get dist-upgrade  `  
 `sudo apt-get install mysql-serverYou will get this type of  `  
 
-2. Cài đặt  
+###2. Cài đặt  
 
 `$ wget -c https://repo.mysql.com//mysql-apt-config_0.8.13-1_all.deb  `
 
@@ -18,3 +18,7 @@
 `sudo apt update  `
 
 `sudo apt-get install mysql-server  `
+
+### 3. Cách reset password root 
+ 
+`mysql_secure_installation`  
