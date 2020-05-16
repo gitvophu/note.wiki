@@ -26,9 +26,13 @@
 `mysql_secure_installation`  
 
 ### 4. Cách tạo user và gán quyền  
+Lưu ý : Khi setup `mysql_secure_installation` xong. Cần phải tạo user khác để login thì mới được. tài khoản root có thể bị chặn remotely
 
 Chạy lệnh :
 
 `CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';`  
 
 `GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';`  
+
+`FLUSH PRIVILEGES;`  
+
