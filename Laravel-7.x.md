@@ -36,6 +36,7 @@
 ## 3. Lỗi The server requested authentication method unknown to the client
 
 **Mô tả**  
+Khi chạy `php artisan migrate`  
 > SQLSTATE[HY000] [2054] The server requested authentication method unknown to the client (SQL: select * from information_schema.tables where table_schema = phuvoblog and table_name = migrations and table_type = 'BASE TABLE')
 
 **Nguyên nhân**  
