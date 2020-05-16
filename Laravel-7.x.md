@@ -21,3 +21,31 @@
 **Nguyên nhân :**
 * Khả năng password có chứ dấu `#`, dấu này sẽ bị bỏ qua trong `.env`, cho nên passowrd sẽ bị sai
 * Password nhập bị sai
+
+## 2. Lỗi Class 'Illuminate\Database\MySqlConnection' not found
+
+**Mô tả**  
+
+> FatalThrowableError in ConnectionFactory.php line 217: Class 'Illuminate\Database\MySqlConnection' not found
+
+**Khắc phục**  
+
+* Xóa toàn bộ folder `vendor`
+* Chạy lại `composer install` 
+
+## 3. Lỗi The server requested authentication method unknown to the client
+
+**Mô tả**  
+> SQLSTATE[HY000] [2054] The server requested authentication method unknown to the client (SQL: select * from information_schema.tables where table_schema = phuvoblog and table_name = migrations and table_type = 'BASE TABLE')
+
+**Nguyên nhân**  
+Phiên bản mysql 8 ko tương thích php
+
+**Khắc phục**  
+Chạy lệnh
+
+
+`ALTER USER 'user'@"localhost" IDENTIFIED WITH mysql_native_password BY 'password';`
+
+
+
