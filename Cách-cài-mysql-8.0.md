@@ -36,3 +36,6 @@ Chạy lệnh :
 
 `FLUSH PRIVILEGES;`  
 
+Native password
+
+`ALTER USER 'phuvo'@'localhost' IDENTIFIED WITH mysql_native_password BY 'Phu6969@@';`
